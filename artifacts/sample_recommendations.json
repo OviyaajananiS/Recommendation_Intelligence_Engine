@@ -1,0 +1,394 @@
+{
+  "USR-0001": [
+    {
+      "rank": 1,
+      "item_id": "SKU-0121",
+      "title": "Form Essential 1",
+      "category": "Style",
+      "price": 624.77,
+      "quality_score": 0.9765,
+      "score": 0.503,
+      "explanation": "Matches your demonstrated interest in Style",
+      "signals": {
+        "collaborative": 0.2534,
+        "content": 0.831,
+        "popularity": 0.6551,
+        "quality": 0.9765
+      }
+    },
+    {
+      "rank": 2,
+      "item_id": "SKU-0128",
+      "title": "Form Studio 8",
+      "category": "Style",
+      "price": 574.34,
+      "quality_score": 0.9267,
+      "score": 0.422921,
+      "explanation": "Matches your demonstrated interest in Style",
+      "signals": {
+        "collaborative": 0.1447,
+        "content": 0.7741,
+        "popularity": 0.648,
+        "quality": 0.9267
+      }
+    },
+    {
+      "rank": 3,
+      "item_id": "SKU-0004",
+      "title": "Wave Studio 4",
+      "category": "Audio",
+      "price": 186.7,
+      "quality_score": 0.8197,
+      "score": 0.399585,
+      "explanation": "Matches your demonstrated interest in Audio",
+      "signals": {
+        "collaborative": 0.2703,
+        "content": 0.454,
+        "popularity": 0.7376,
+        "quality": 0.8197
+      }
+    },
+    {
+      "rank": 4,
+      "item_id": "SKU-0139",
+      "title": "Form Pro 19",
+      "category": "Style",
+      "price": 356.92,
+      "quality_score": 0.9721,
+      "score": 0.391527,
+      "explanation": "Matches your demonstrated interest in Style",
+      "signals": {
+        "collaborative": 0.2518,
+        "content": 0.5005,
+        "popularity": 0.5428,
+        "quality": 0.9721
+      }
+    },
+    {
+      "rank": 5,
+      "item_id": "SKU-0130",
+      "title": "Form Plus 10",
+      "category": "Style",
+      "price": 99.17,
+      "quality_score": 0.7635,
+      "score": 0.387517,
+      "explanation": "Matches your demonstrated interest in Style",
+      "signals": {
+        "collaborative": 0.2901,
+        "content": 0.4921,
+        "popularity": 0.4214,
+        "quality": 0.7635
+      }
+    },
+    {
+      "rank": 6,
+      "item_id": "SKU-0133",
+      "title": "Form Essential 13",
+      "category": "Style",
+      "price": 527.37,
+      "quality_score": 0.8482,
+      "score": 0.365433,
+      "explanation": "Matches your demonstrated interest in Style",
+      "signals": {
+        "collaborative": 0.1955,
+        "content": 0.5798,
+        "popularity": 0.4154,
+        "quality": 0.8482
+      }
+    }
+  ],
+  "USR-0002": [
+    {
+      "rank": 1,
+      "item_id": "SKU-0141",
+      "title": "Arc Essential 1",
+      "category": "Gaming",
+      "price": 50.47,
+      "quality_score": 0.7542,
+      "score": 0.638115,
+      "explanation": "Matches your demonstrated interest in Gaming",
+      "signals": {
+        "collaborative": 0.4811,
+        "content": 0.9787,
+        "popularity": 0.4223,
+        "quality": 0.7542
+      }
+    },
+    {
+      "rank": 2,
+      "item_id": "SKU-0153",
+      "title": "Arc Essential 13",
+      "category": "Gaming",
+      "price": 324.99,
+      "quality_score": 0.9653,
+      "score": 0.621463,
+      "explanation": "Matches your demonstrated interest in Gaming",
+      "signals": {
+        "collaborative": 0.4767,
+        "content": 0.8159,
+        "popularity": 0.6624,
+        "quality": 0.9653
+      }
+    },
+    {
+      "rank": 3,
+      "item_id": "SKU-0151",
+      "title": "Arc Pro 11",
+      "category": "Gaming",
+      "price": 379.79,
+      "quality_score": 0.6684,
+      "score": 0.590163,
+      "explanation": "Matches your demonstrated interest in Gaming",
+      "signals": {
+        "collaborative": 0.4863,
+        "content": 0.8268,
+        "popularity": 0.4124,
+        "quality": 0.6684
+      }
+    },
+    {
+      "rank": 4,
+      "item_id": "SKU-0144",
+      "title": "Arc Studio 4",
+      "category": "Gaming",
+      "price": 638.42,
+      "quality_score": 0.6216,
+      "score": 0.572765,
+      "explanation": "Matches your demonstrated interest in Gaming",
+      "signals": {
+        "collaborative": 0.4991,
+        "content": 0.7112,
+        "popularity": 0.5383,
+        "quality": 0.6216
+      }
+    },
+    {
+      "rank": 5,
+      "item_id": "SKU-0061",
+      "title": "Habitat Essential 1",
+      "category": "Home",
+      "price": 62.22,
+      "quality_score": 0.8328,
+      "score": 0.552543,
+      "explanation": "Matches your demonstrated interest in Home",
+      "signals": {
+        "collaborative": 0.4189,
+        "content": 0.7874,
+        "popularity": 0.4431,
+        "quality": 0.8328
+      }
+    },
+    {
+      "rank": 6,
+      "item_id": "SKU-0145",
+      "title": "Arc Essential 5",
+      "category": "Gaming",
+      "price": 311.37,
+      "quality_score": 0.9424,
+      "score": 0.545619,
+      "explanation": "Matches your demonstrated interest in Gaming",
+      "signals": {
+        "collaborative": 0.425,
+        "content": 0.736,
+        "popularity": 0.4395,
+        "quality": 0.9424
+      }
+    }
+  ],
+  "USR-0003": [
+    {
+      "rank": 1,
+      "item_id": "SKU-0004",
+      "title": "Wave Studio 4",
+      "category": "Audio",
+      "price": 186.7,
+      "quality_score": 0.8197,
+      "score": 0.646108,
+      "explanation": "Matches your demonstrated interest in Audio",
+      "signals": {
+        "collaborative": 0.4284,
+        "content": 0.9858,
+        "popularity": 0.7376,
+        "quality": 0.8197
+      }
+    },
+    {
+      "rank": 2,
+      "item_id": "SKU-0001",
+      "title": "Wave Essential 1",
+      "category": "Audio",
+      "price": 638.76,
+      "quality_score": 0.8711,
+      "score": 0.623636,
+      "explanation": "Matches your demonstrated interest in Audio",
+      "signals": {
+        "collaborative": 0.525,
+        "content": 0.7929,
+        "popularity": 0.5346,
+        "quality": 0.8711
+      }
+    },
+    {
+      "rank": 3,
+      "item_id": "SKU-0019",
+      "title": "Wave Pro 19",
+      "category": "Audio",
+      "price": 143.55,
+      "quality_score": 0.6282,
+      "score": 0.582163,
+      "explanation": "Matches your demonstrated interest in Audio",
+      "signals": {
+        "collaborative": 0.4318,
+        "content": 0.8761,
+        "popularity": 0.5044,
+        "quality": 0.6282
+      }
+    },
+    {
+      "rank": 4,
+      "item_id": "SKU-0020",
+      "title": "Wave Studio 20",
+      "category": "Audio",
+      "price": 354.7,
+      "quality_score": 0.6781,
+      "score": 0.57587,
+      "explanation": "Matches your demonstrated interest in Audio",
+      "signals": {
+        "collaborative": 0.4315,
+        "content": 0.7986,
+        "popularity": 0.6507,
+        "quality": 0.6781
+      }
+    },
+    {
+      "rank": 5,
+      "item_id": "SKU-0016",
+      "title": "Wave Studio 16",
+      "category": "Audio",
+      "price": 336.69,
+      "quality_score": 0.6973,
+      "score": 0.54399,
+      "explanation": "Matches your demonstrated interest in Audio",
+      "signals": {
+        "collaborative": 0.3634,
+        "content": 0.9646,
+        "popularity": 0.1988,
+        "quality": 0.6973
+      }
+    },
+    {
+      "rank": 6,
+      "item_id": "SKU-0018",
+      "title": "Wave Plus 18",
+      "category": "Audio",
+      "price": 422.84,
+      "quality_score": 0.9022,
+      "score": 0.543646,
+      "explanation": "Matches your demonstrated interest in Audio",
+      "signals": {
+        "collaborative": 0.4736,
+        "content": 0.5956,
+        "popularity": 0.5936,
+        "quality": 0.9022
+      }
+    }
+  ],
+  "USR-0004": [
+    {
+      "rank": 1,
+      "item_id": "SKU-0088",
+      "title": "Trail Studio 8",
+      "category": "Outdoors",
+      "price": 515.24,
+      "quality_score": 0.6244,
+      "score": 0.653167,
+      "explanation": "Matches your demonstrated interest in Outdoors",
+      "signals": {
+        "collaborative": 0.5881,
+        "content": 0.8941,
+        "popularity": 0.3025,
+        "quality": 0.6244
+      }
+    },
+    {
+      "rank": 2,
+      "item_id": "SKU-0100",
+      "title": "Trail Studio 20",
+      "category": "Outdoors",
+      "price": 461.87,
+      "quality_score": 0.6396,
+      "score": 0.648239,
+      "explanation": "Matches your demonstrated interest in Outdoors",
+      "signals": {
+        "collaborative": 0.6001,
+        "content": 0.7386,
+        "popularity": 0.6465,
+        "quality": 0.6396
+      }
+    },
+    {
+      "rank": 3,
+      "item_id": "SKU-0082",
+      "title": "Trail Plus 2",
+      "category": "Outdoors",
+      "price": 578.41,
+      "quality_score": 0.8616,
+      "score": 0.646275,
+      "explanation": "Matches your demonstrated interest in Outdoors",
+      "signals": {
+        "collaborative": 0.5971,
+        "content": 0.6601,
+        "popularity": 0.7677,
+        "quality": 0.8616
+      }
+    },
+    {
+      "rank": 4,
+      "item_id": "SKU-0091",
+      "title": "Trail Pro 11",
+      "category": "Outdoors",
+      "price": 623.22,
+      "quality_score": 0.6583,
+      "score": 0.612796,
+      "explanation": "Matches your demonstrated interest in Outdoors",
+      "signals": {
+        "collaborative": 0.5004,
+        "content": 0.8973,
+        "popularity": 0.3548,
+        "quality": 0.6583
+      }
+    },
+    {
+      "rank": 5,
+      "item_id": "SKU-0081",
+      "title": "Trail Essential 1",
+      "category": "Outdoors",
+      "price": 107.85,
+      "quality_score": 0.6516,
+      "score": 0.585081,
+      "explanation": "Matches your demonstrated interest in Outdoors",
+      "signals": {
+        "collaborative": 0.44,
+        "content": 0.8263,
+        "popularity": 0.6264,
+        "quality": 0.6516
+      }
+    },
+    {
+      "rank": 6,
+      "item_id": "SKU-0087",
+      "title": "Trail Pro 7",
+      "category": "Outdoors",
+      "price": 632.98,
+      "quality_score": 0.8493,
+      "score": 0.582248,
+      "explanation": "Matches your demonstrated interest in Outdoors",
+      "signals": {
+        "collaborative": 0.4665,
+        "content": 0.7804,
+        "popularity": 0.4908,
+        "quality": 0.8493
+      }
+    }
+  ]
+}

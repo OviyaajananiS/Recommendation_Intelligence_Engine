@@ -1,0 +1,192 @@
+{
+  "status": "passed",
+  "dataset": {
+    "name": "simulated_retail_validation",
+    "is_simulated": true,
+    "users": 520,
+    "items": 160,
+    "interactions": 12000,
+    "holdout_users": 519,
+    "categories": 8
+  },
+  "primary": {
+    "strategy": "hybrid",
+    "users": 519,
+    "precision_at_10": 0.019461,
+    "recall_at_10": 0.194605,
+    "ndcg_at_10": 0.089768,
+    "hit_rate_at_10": 0.194605,
+    "catalog_coverage_at_10": 1.0,
+    "novelty_at_10": 7.298437
+  },
+  "leaderboard": [
+    {
+      "strategy": "content",
+      "users": 519,
+      "precision_at_10": 0.019846,
+      "recall_at_10": 0.198459,
+      "ndcg_at_10": 0.08999,
+      "hit_rate_at_10": 0.198459,
+      "catalog_coverage_at_10": 1.0,
+      "novelty_at_10": 7.318759
+    },
+    {
+      "strategy": "hybrid",
+      "users": 519,
+      "precision_at_10": 0.019461,
+      "recall_at_10": 0.194605,
+      "ndcg_at_10": 0.089768,
+      "hit_rate_at_10": 0.194605,
+      "catalog_coverage_at_10": 1.0,
+      "novelty_at_10": 7.298437
+    },
+    {
+      "strategy": "collaborative",
+      "users": 519,
+      "precision_at_10": 0.013873,
+      "recall_at_10": 0.138728,
+      "ndcg_at_10": 0.069889,
+      "hit_rate_at_10": 0.138728,
+      "catalog_coverage_at_10": 1.0,
+      "novelty_at_10": 7.30346
+    },
+    {
+      "strategy": "popularity",
+      "users": 519,
+      "precision_at_10": 0.004239,
+      "recall_at_10": 0.042389,
+      "ndcg_at_10": 0.018643,
+      "hit_rate_at_10": 0.042389,
+      "catalog_coverage_at_10": 0.1,
+      "novelty_at_10": 7.053077
+    }
+  ],
+  "event_mix": [
+    {
+      "event_type": "view",
+      "count": 6863
+    },
+    {
+      "event_type": "cart",
+      "count": 1615
+    },
+    {
+      "event_type": "purchase",
+      "count": 1479
+    },
+    {
+      "event_type": "favorite",
+      "count": 1472
+    },
+    {
+      "event_type": "dismiss",
+      "count": 571
+    }
+  ],
+  "category_mix": [
+    {
+      "category": "Audio",
+      "items": 20
+    },
+    {
+      "category": "Computing",
+      "items": 20
+    },
+    {
+      "category": "Fitness",
+      "items": 20
+    },
+    {
+      "category": "Home",
+      "items": 20
+    },
+    {
+      "category": "Outdoors",
+      "items": 20
+    },
+    {
+      "category": "Photography",
+      "items": 20
+    },
+    {
+      "category": "Style",
+      "items": 20
+    },
+    {
+      "category": "Gaming",
+      "items": 20
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Home",
+      "users": 76
+    },
+    {
+      "segment": "Photography",
+      "users": 69
+    },
+    {
+      "segment": "Style",
+      "users": 67
+    },
+    {
+      "segment": "Audio",
+      "users": 66
+    },
+    {
+      "segment": "Gaming",
+      "users": 65
+    },
+    {
+      "segment": "Computing",
+      "users": 62
+    },
+    {
+      "segment": "Fitness",
+      "users": 58
+    },
+    {
+      "segment": "Outdoors",
+      "users": 57
+    }
+  ],
+  "training": {
+    "fit_seconds": 0.6953,
+    "latent_factors": 32,
+    "explained_variance": 0.447778,
+    "strategy_weights": {
+      "hybrid": {
+        "collaborative": 0.55,
+        "content": 0.3,
+        "popularity": 0.1,
+        "quality": 0.05
+      },
+      "collaborative": {
+        "collaborative": 1.0,
+        "content": 0.0,
+        "popularity": 0.0,
+        "quality": 0.0
+      },
+      "content": {
+        "collaborative": 0.0,
+        "content": 0.85,
+        "popularity": 0.1,
+        "quality": 0.05
+      },
+      "popularity": {
+        "collaborative": 0.0,
+        "content": 0.0,
+        "popularity": 0.9,
+        "quality": 0.1
+      }
+    }
+  },
+  "data_quality": {
+    "users": 520,
+    "items": 160,
+    "interactions": 12000,
+    "orphan_interactions": 0,
+    "duplicate_items": 0
+  }
+}

@@ -1,0 +1,18 @@
+Recommendation Intelligence Engine — automated verification
+Command: python -m pytest tests -q
+Date: 2026-08-31
+
+............                                                             [100%]
+12 passed in 2.70s
+
+Coverage areas:
+  PASS catalog and interaction schema validation
+  PASS invalid columns, event types, and orphan item rejection
+  PASS known-user ranking and seen-item exclusion
+  PASS anonymous interest-based cold start
+  PASS negative-feedback session reranking
+  PASS semantic similar-item lookup
+  PASS chronological holdout evaluation contract
+  PASS health and recommendation API contracts
+  PASS anonymous recommendation and feedback API contract
+  PASS unknown-item HTTP error handling

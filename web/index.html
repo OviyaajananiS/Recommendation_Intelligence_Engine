@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRISM//RECO — Recommendation Intelligence</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="ambient one"></div><div class="ambient two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-glyph"><i></i><i></i><i></i></span><span><strong>PRISM<span>//</span>RECO</strong><small>RECOMMENDATION INTELLIGENCE</small></span></a>
+    <nav aria-label="Application sections">
+      <button class="nav-button active" data-tab="command">Command center</button>
+      <button class="nav-button" data-tab="studio">Audience lab</button>
+      <button class="nav-button" data-tab="evidence">Evidence</button>
+    </nav>
+    <div class="model-state"><span></span><div><small>RANKER STATE</small><strong id="model-state">CONNECTING</strong></div></div>
+  </header>
+
+  <main>
+    <section class="tab-panel active" id="command">
+      <div class="hero-grid">
+        <article class="hero-copy">
+          <p class="eyebrow">PERSONALISATION CONTROL PLANE / LIVE</p>
+          <h1>Every click<br>is a <em>clue.</em></h1>
+          <p class="lede">A hybrid ranking engine turns implicit behaviour and catalog meaning into relevant, explainable product discovery—even when a visitor is brand new.</p>
+          <div class="hero-actions"><button class="primary" data-jump="studio">Open audience lab <b>↗</b></button><a href="/api/export/recommendations">Export ranked slate ↓</a></div>
+          <div class="evidence-label"><i></i><span><strong>Evidence boundary</strong><small id="dataset-label">Loading run provenance…</small></span></div>
+        </article>
+        <article class="panel live-panel">
+          <div class="panel-heading"><div><p class="eyebrow">LIVE DECISION SURFACE</p><h2>Ranked for <span id="hero-user">USR-0001</span></h2></div><span class="live-chip">HYBRID</span></div>
+          <div class="hero-rankings" id="hero-rankings"><p class="loading">Loading recommendation slate…</p></div>
+          <div class="stream-footer"><span><small>LATENCY TARGET</small><b>&lt; 80 ms</b></span><span><small>SESSION RERANK</small><b>ACTIVE</b></span><span><small>DIRECT PII</small><b>NONE</b></span></div>
+        </article>
+      </div>
+
+      <section class="metric-row">
+        <article><span>01</span><small>HIT RATE @10</small><strong id="metric-hit">—</strong><p>Chronological next-item holdout</p></article>
+        <article><span>02</span><small>NDCG @10</small><strong id="metric-ndcg">—</strong><p>Position-aware ranking quality</p></article>
+        <article><span>03</span><small>CATALOG COVERAGE</small><strong id="metric-coverage">—</strong><p>Discovery across available items</p></article>
+        <article><span>04</span><small>BEHAVIOURAL EVENTS</small><strong id="metric-events">—</strong><p>Across <b id="metric-users">—</b> user profiles</p></article>
+      </section>
+
+      <div class="command-grid">
+        <article class="panel topology-panel">
+          <div class="panel-heading"><div><p class="eyebrow">DECISION TOPOLOGY</p><h2>Adaptive hybrid ranking</h2></div><span class="outline-chip">4 SIGNALS</span></div>
+          <div class="topology">
+            <div class="source"><small>BEHAVIOUR</small><strong>Implicit events</strong><span>View · save · cart · purchase</span></div>
+            <div class="source"><small>CATALOG</small><strong>Semantic profile</strong><span>Title · category · attributes</span></div>
+            <div class="merge"><i></i><b>+</b><i></i></div>
+            <div class="ranker"><small>HYBRID SCORE</small><strong>CF + content + trend</strong><span>Context-aware signal weighting</span></div>
+            <div class="arrow">→</div>
+            <div class="outcome"><small>OUTCOME</small><strong>Ranked slate</strong><span>Reason · confidence · action</span></div>
+          </div>
+        </article>
+        <article class="panel activity-panel">
+          <div class="panel-heading"><div><p class="eyebrow">BEHAVIOURAL PULSE</p><h2>Recent events</h2></div><span class="pulse-dot"></span></div>
+          <div id="activity-feed" class="activity-feed"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="studio">
+      <div class="section-intro">
+        <div><p class="eyebrow">INTERACTIVE RANKING WORKBENCH</p><h1>Audience lab</h1></div>
+        <p>Switch between known-user personalisation and anonymous cold start. Every slate is returned by the persisted model through the production API.</p>
+      </div>
+      <section class="panel controls-panel">
+        <div class="control-block"><label>Audience identity</label><select id="user-select"><option value="USR-0001">Loading users…</option><option value="">Anonymous visitor</option></select></div>
+        <div class="control-block"><label>Ranking strategy</label><select id="strategy-select"><option value="hybrid">Adaptive hybrid</option><option value="collaborative">Collaborative only</option><option value="content">Content only</option><option value="popularity">Popularity baseline</option></select></div>
+        <div class="control-block grow"><label>Cold-start interests</label><div class="interest-chips" id="interest-chips"></div></div>
+        <button class="primary" id="generate-button">Generate slate <b>→</b></button>
+      </section>
+      <div class="studio-meta"><div><span class="mode-dot"></span><small>SERVING MODE</small><strong id="serving-mode">KNOWN USER</strong></div><p id="profile-summary">Loading preference profile…</p><a id="export-link" href="/api/export/recommendations?user_id=USR-0001">Export CSV ↓</a></div>
+      <section class="recommendation-grid" id="recommendation-grid"></section>
+      <article class="panel similar-panel" id="similar-panel">
+        <div class="panel-heading"><div><p class="eyebrow">SEMANTIC NEIGHBOURHOOD</p><h2 id="similar-title">Select “Find similar” on any result</h2></div><button class="ghost" id="close-similar">Close</button></div>
+        <div class="similar-grid" id="similar-grid"></div>
+      </article>
+    </section>
+
+    <section class="tab-panel" id="evidence">
+      <div class="section-intro">
+        <div><p class="eyebrow">REPRODUCIBLE OFFLINE EVALUATION</p><h1>Evidence room</h1></div>
+        <p>Strategies are compared on the same per-user chronological holdout. Ranking metrics, data scope, and deployment limitations remain visible.</p>
+      </div>
+      <article class="panel leaderboard-panel">
+        <div class="panel-heading"><div><p class="eyebrow">NEXT-ITEM RANKING</p><h2>Strategy leaderboard</h2></div><span class="outline-chip">K = 10</span></div>
+        <div class="table-wrap"><table><thead><tr><th>Rank</th><th>Strategy</th><th>Hit rate</th><th>NDCG</th><th>Coverage</th><th>Novelty</th></tr></thead><tbody id="leaderboard-body"></tbody></table></div>
+      </article>
+      <div class="evidence-grid">
+        <article class="panel mix-panel"><div class="panel-heading"><div><p class="eyebrow">TRAINING SIGNALS</p><h2>Interaction mix</h2></div><small>IMPLICIT FEEDBACK</small></div><div id="event-mix" class="bars"></div></article>
+        <article class="panel catalog-panel"><div class="panel-heading"><div><p class="eyebrow">CATALOG HEALTH</p><h2>Category distribution</h2></div><small id="catalog-count">— ITEMS</small></div><div id="category-cloud" class="category-cloud"></div></article>
+      </div>
+      <article class="panel governance-panel"><div><p class="eyebrow">RESPONSIBLE PERSONALISATION</p><h2>Production controls</h2></div><div class="governance-items"><p><b>01</b><strong>Data minimisation</strong><span>Anonymous user IDs and event purpose limitation; no direct PII required.</span></p><p><b>02</b><strong>Bias monitoring</strong><span>Track exposure, coverage, and segment quality—not only conversion.</span></p><p><b>03</b><strong>Feedback agency</strong><span>Not-interested signals immediately influence session reranking.</span></p><p><b>04</b><strong>Drift response</strong><span>Retrain as catalog, seasonality, and preference distributions change.</span></p></div></article>
+    </section>
+  </main>
+  <footer><span>PRISM//RECO</span><p>Hybrid recommendation infrastructure · simulated validation evidence</p><a href="/docs">OpenAPI ↗</a></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

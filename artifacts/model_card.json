@@ -1,0 +1,23 @@
+{
+  "model": "two-tower hybrid ranker",
+  "positive_events": [
+    "view",
+    "favorite",
+    "cart",
+    "purchase"
+  ],
+  "negative_events": [
+    "dismiss"
+  ],
+  "evaluation": "per-user chronological last-high-intent-event holdout",
+  "serving_modes": [
+    "known_user",
+    "anonymous_interests",
+    "similar_items"
+  ],
+  "known_limits": [
+    "Demo metrics are based on simulated behavioural data",
+    "Production deployment requires consent, retention, and bias controls",
+    "Retraining and drift monitoring are required as catalog and preferences change"
+  ]
+}
